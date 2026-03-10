@@ -38,3 +38,11 @@ Thumbs.db
 
 # Environment Variables
 .env
+
+# Data files
+data/
+*.parquet
+*.csv
+*.gz
+*.crc
+_SUCCESS
